@@ -3,3 +3,5 @@
 Prioritäten
 1. Einkaufen gehen - niedrig, 2. Für die Prüfung lernen - hoch, 3. SOFT-Uebung machen - hoch 4. Sport machen - mittel 5. Emails beantworten - niedrig 6. Putzen - mittel, 7. Kochen - hoch, 8. Hausübung machen - hoch
 Präsentation erstellen - niedrig
+
+- GitHub-Verbindung erfolgreich getestet
